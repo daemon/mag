@@ -6,4 +6,5 @@ from ._completion import (
     rate_limit,
     retry,
 )
+from ._claude_code import ClaudeCodeCompletionInitializer
 from ._agent import Agent
