@@ -4,6 +4,15 @@ Write Python resembling BARR-C's coding style, e.g.,
 
 ```python
 def foo(x: int) -> int:
+    """
+    This function does something for `x`. It calls :py:meth:`.do_something`.
+
+    Args:
+        x: The input value.
+
+    Returns:
+        The output value.
+    """
     for i in range(x):
         do_something()
         do_something_else()
@@ -35,3 +44,5 @@ def foo(x: int) -> int:
         
     return x  # space before return if not directly below function definition
 ```
+
+Also, reduce your use of # comments unless extremely necessary. For docstrings, use Google style. You have up to 120 columns per line.

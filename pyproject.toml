@@ -1,5 +1,5 @@
 [project]
-name = "gata"
+name = "mag"
 version = "0.1.0"
 description = "Great agents think alike"
 readme = "README.md"
@@ -15,9 +15,14 @@ dependencies = [
     "scikit-learn~=1.9.1",
 ]
 
+[project.optional-dependencies]
+ale = [
+    "ale-bench @ git+https://github.com/SakanaAI/ALE-Bench.git@8ba16e6baf743aa8736516c45d1c52afdbd4de99",
+]
+
 [build-system]
 requires = ["setuptools>=61"]
 build-backend = "setuptools.build_meta"
 
 [tool.setuptools.packages.find]
-include = ["gata", "gata.*"]
+include = ["mag", "mag.*"]

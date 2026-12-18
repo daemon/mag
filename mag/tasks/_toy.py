@@ -33,6 +33,9 @@ class ShortStoryTask(Task):
     
     @override
     def on_next_round(self, agent_graph: "AgentGraph") -> None:
+        for agent in agent_graph.agents:
+            agent.inbox.clear()
+
         instruction = (
             "Pick the most interesting story that you have seen so far (including your own) and make it "
             f"even more interesting. Keep it at 100 words or less about {self.parameters['topic']}. Respond with the story only."
